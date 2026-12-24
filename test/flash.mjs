@@ -83,7 +83,8 @@ const urls = LIVE
   ? { google: 'https://www.google.com/', signin: 'https://accounts.google.com/', wikipedia: 'https://es.wikipedia.org/wiki/Costa_Rica', github: 'https://github.com/', nacion: 'https://www.nacion.com/' }
   : Object.fromEntries(Object.keys(routes).map((route) => [route.slice(1), base + route]))
 const results = {}
-for (const mode of ['without', 'with']) {
+// Both browsers run at the same time, each with its own profile.
+await Promise.all(['without', 'with'].map(async (mode) => {
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'dark-loading-'))
   // The same entry chrome://flags writes when the option is set to "Enabled".
   if (mode === 'with')
@@ -103,7 +104,7 @@ for (const mode of ['without', 'with']) {
   }
   await context.close()
   fs.rmSync(profile, { recursive: true, force: true })
-}
+}))
 server.close()
 
 if (!LIVE) {

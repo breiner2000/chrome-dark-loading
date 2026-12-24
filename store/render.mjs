@@ -4,9 +4,7 @@ import { fileURLToPath } from 'node:url'
 import { chromium } from 'playwright-core'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const icon = (size) => `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 128 128">
-  <rect x="17" y="17" width="94" height="94" rx="22" fill="#23263a" stroke="#8f9bff" stroke-width="3"/>
-  <path d="M75 37a29 29 0 1 0 17 43a25 25 0 0 1-17-43z" fill="#ffd66b"/></svg>`
+const icon = (size) => `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}"><rect width="100%" height="100%" fill="#000"/></svg>`
 const FONT = 'font-family:Ubuntu,Arial,sans-serif'
 const pane = (label, background, spinner) => `<div style="width:540px"><div style="font-size:28px;margin-bottom:18px;color:#c9cdf5">${label}</div>
   <div style="border-radius:14px;overflow:hidden;border:1px solid #555a7a"><div style="height:46px;background:#34374d;display:flex;align-items:center;gap:9px;padding:0 16px">

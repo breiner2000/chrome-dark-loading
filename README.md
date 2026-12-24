@@ -1,32 +1,38 @@
 # Dark Loading
 
-Todas las páginas oscuras en Chrome, también las que son blancas por defecto y también mientras cargan. Son dos piezas:
+[Español](README.es.md)
 
-- **Esta extensión** pinta el fondo oscuro antes del primer fotograma y se quita cuando la página muestra su contenido.
-- **El modo oscuro automático de Chrome** oscurece la página ya cargada y respeta las que ya son oscuras.
+Every page dark in Chrome, including the ones that are white by default and while they load. It takes two pieces:
 
-No pide permisos extra, no guarda datos ni hace peticiones.
+- **This extension** paints a dark background before the first frame and steps aside when the page shows its content.
+- **Chrome's automatic dark mode** darkens the loaded page and leaves alone the ones that are already dark.
 
-## Instalar
+It asks for no extra permissions, stores no data and makes no network requests.
 
-1. Abre `chrome://extensions` y activa **Modo de desarrollador**.
-2. **Cargar descomprimida** → carpeta `extension/`.
-3. Para incógnito: **Detalles → Permitir en modo incógnito**.
-4. Abre `chrome://flags/#enable-force-dark`, elige **Enabled** y pulsa **Relaunch**.
-5. Configuración → Aspecto → Modo: **Oscuro** (o Dispositivo, con el sistema en oscuro).
+## Install
 
-Tras editar un archivo, pulsa recargar en la tarjeta de la extensión.
+1. Open `chrome://extensions` and turn on **Developer mode**.
+2. **Load unpacked** → the `extension/` folder.
+3. For incognito windows: **Details → Allow in Incognito**.
+4. Open `chrome://flags/#enable-force-dark`, choose **Enabled** and click **Relaunch**.
+5. Settings → Appearance → Mode: **Dark** (or Device, with a dark system theme).
 
-## Límites
+Without step 4 the extension still removes the white flash, but white websites are white once loaded.
 
-Chrome no deja actuar a las extensiones en `chrome://`, la página de nueva pestaña ni la Chrome Web Store:
-ahí manda el tema de Chrome (Configuración → Aspecto → Modo).
+After editing a file, click reload on the extension's card.
 
-## Pruebas
+## Limits
 
-`pnpm install && pnpm test` graba los fotogramas en el Chrome instalado, con y sin la extensión.
-`node test/flash.mjs --live` hace lo mismo con páginas reales. Las capturas quedan en `test/out/`.
+Chrome does not let extensions run on `chrome://` pages, the new tab page or the Chrome Web Store: Chrome's own
+theme decides there (Settings → Appearance → Mode).
 
-## Licencia
+## Tests
 
-[MIT](LICENSE). Política de privacidad: [PRIVACY.md](PRIVACY.md).
+`pnpm install && pnpm test` records the frames in the installed Chrome, with and without the extension and the
+automatic dark mode. `node test/flash.mjs --live` does the same with real pages. Screenshots go to `test/out/`.
+
+`node store/render.mjs` draws the icons and the store images again.
+
+## License
+
+[MIT](LICENSE). Privacy policy: [PRIVACY.md](PRIVACY.md).
