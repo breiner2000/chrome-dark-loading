@@ -15,7 +15,7 @@ the page shows its content. Pages that stay blank stay dark too.
 - Open source (MIT): https://github.com/breiner2000/chrome-dark-loading
 
 Good to know: websites that are white by design are still white after loading. To darken those too, you can turn
-on Chrome's own experimental option at chrome://flags/#enable-force-dark. Extensions cannot run on Chrome's
+on Chrome's own experimental option at chrome://flags/#enable-force-dark ("selective inversion of non-image elements"). Extensions cannot run on Chrome's
 internal pages, the new tab page or the Chrome Web Store.
 
 ## Descripción (español)
@@ -31,7 +31,7 @@ aparece el contenido. Las páginas que se quedan en blanco también se ven oscur
 - Código abierto (MIT): https://github.com/breiner2000/chrome-dark-loading
 
 Ten en cuenta: los sitios blancos por diseño siguen blancos al terminar de cargar. Para oscurecerlos también,
-activa la opción experimental de Chrome en chrome://flags/#enable-force-dark. Las extensiones no pueden actuar en
+activa la opción experimental de Chrome en chrome://flags/#enable-force-dark ("selective inversion of non-image elements"). Las extensiones no pueden actuar en
 las páginas internas de Chrome, la pestaña nueva ni la Chrome Web Store.
 
 ## Privacy tab

@@ -14,7 +14,8 @@ No pide permisos extra, no guarda datos ni hace peticiones.
 1. Abre `chrome://extensions` y activa **Modo de desarrollador**.
 2. **Cargar descomprimida** → carpeta `extension/`.
 3. Para incógnito: **Detalles → Permitir en modo incógnito**.
-4. Abre `chrome://flags/#enable-force-dark`, elige **Enabled** y pulsa **Relaunch**.
+4. Abre `chrome://flags/#enable-force-dark`, elige **Enabled with selective inversion of non-image elements** y
+   pulsa **Relaunch**. Con **Enabled** a secas también se invierten las imágenes pequeñas: un icono negro se ve blanco.
 5. Configuración → Aspecto → Modo: **Oscuro** (o Dispositivo, con el sistema en oscuro).
 
 Tras editar un archivo, pulsa recargar en la tarjeta de la extensión.

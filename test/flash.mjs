@@ -86,9 +86,9 @@ const results = {}
 // Both browsers run at the same time, each with its own profile.
 await Promise.all(['without', 'with'].map(async (mode) => {
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'dark-loading-'))
-  // The same entry chrome://flags writes when the option is set to "Enabled".
+  // The same entry chrome://flags writes for "Enabled with selective inversion of non-image elements".
   if (mode === 'with')
-    fs.writeFileSync(path.join(profile, 'Local State'), JSON.stringify({ browser: { enabled_labs_experiments: ['enable-force-dark@1'] } }))
+    fs.writeFileSync(path.join(profile, 'Local State'), JSON.stringify({ browser: { enabled_labs_experiments: ['enable-force-dark@6'] } }))
   const context = await chromium.launchPersistentContext(profile, {
     executablePath: process.env.CHROME ?? '/usr/bin/google-chrome',
     headless: false,

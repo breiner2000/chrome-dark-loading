@@ -14,7 +14,8 @@ It asks for no extra permissions, stores no data and makes no network requests.
 1. Open `chrome://extensions` and turn on **Developer mode**.
 2. **Load unpacked** → the `extension/` folder.
 3. For incognito windows: **Details → Allow in Incognito**.
-4. Open `chrome://flags/#enable-force-dark`, choose **Enabled** and click **Relaunch**.
+4. Open `chrome://flags/#enable-force-dark`, choose **Enabled with selective inversion of non-image
+   elements** and click **Relaunch**. Plain **Enabled** also inverts small images: a black icon looks white.
 5. Settings → Appearance → Mode: **Dark** (or Device, with a dark system theme).
 
 Without step 4 the extension still removes the white flash, but white websites are white once loaded.
