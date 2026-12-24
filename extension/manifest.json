@@ -1,16 +1,25 @@
 {
   "manifest_version": 3,
   "name": "Dark Loading",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Keeps pages dark while they load, so there is no white flash.",
   "minimum_chrome_version": "111",
   "content_scripts": [
     {
-      "matches": ["<all_urls>"],
-      "js": ["dark-loading.js"],
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "dark-loading.js"
+      ],
       "run_at": "document_start",
       "all_frames": false,
       "match_about_blank": true
     }
-  ]
+  ],
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
 }

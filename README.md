@@ -26,3 +26,7 @@ ahí manda el tema de Chrome (Configuración → Aspecto → Modo).
 
 `pnpm install && pnpm test` graba los fotogramas en el Chrome instalado, con y sin la extensión.
 `node test/flash.mjs --live` hace lo mismo con páginas reales. Las capturas quedan en `test/out/`.
+
+## Licencia
+
+[MIT](LICENSE). Política de privacidad: [PRIVACY.md](PRIVACY.md).
